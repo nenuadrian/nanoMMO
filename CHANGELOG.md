@@ -7,6 +7,12 @@ A version is MAJOR.MINOR.PATCH, from `project()` in `CMakeLists.txt`. While the 
 changing what the client and the servers say to each other. The login server lets in a client of
 its own major and minor version, and turns any other away.
 
+## 0.97.9 (2026-12-01)
+
+- The README opens with a GIF of the game as it is now, from the login screen to Campus Martius,
+  where the cover image was, and the API docs' main page shows it too.
+- The README's list of the docs is gone. The pages are in `docs/`, and in the API docs' menu.
+
 ## 0.97.8 (2026-11-25)
 
 - A world server on port 0, as the tests start them, listens on a TCP port the system picks and

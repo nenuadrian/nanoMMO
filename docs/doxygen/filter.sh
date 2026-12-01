@@ -13,7 +13,7 @@
 #   with the link's words, to the label Doxygen gives the page,
 #   md_docs_2<name>, and the page keeps its address.
 # - The templates aren't pages, so links to them go to GitHub.
-# - The README's cover, an image in .github inside a link, becomes the same
+# - The README's picture of the game, a GIF in .github inside a link, becomes the same
 #   link in HTML, around the copy the docs keep beside their pages, so that it
 #   shows, and without a caption that repeats what it says.
 # - A link to a section of another page, such as docs/gameplay.md#items, works
@@ -54,6 +54,6 @@ case $file in
     ' "$file"
     ;;
   *)
-    sed -E 's#^\[!\[([^]]*)\]\(\.github/(cover\.jpg)\)\]\(([^)]*)\)$#<a href="\3"><img src="\2" alt="\1"></a>#' "$file"
+    sed -E 's#^\[!\[([^]]*)\]\(\.github/(game\.gif)\)\]\(([^)]*)\)$#<a href="\3"><img src="\2" alt="\1"></a>#' "$file"
     ;;
 esac | sed -E 's/[.]md#[a-z0-9-]+[)]/.md)/g'

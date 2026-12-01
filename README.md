@@ -1,4 +1,4 @@
-[![nanoMMO, an MMORPG built from scratch in C++](.github/cover.jpg)](https://nanommo.nenuadrian.com)
+[![nanoMMO, an MMORPG built from scratch in C++](.github/game.gif)](https://nanommo.nenuadrian.com)
 
 # nanoMMO
 
@@ -87,54 +87,3 @@ another computer is in [Getting started](docs/getting-started.md#6-play-from-ano
 `protocol/nanommo.proto` is the contract between the client and the servers. The build runs protoc on
 it, and all sides use the C++ it generates. Items, monsters and NPCs are data (see
 [Content](docs/content.md)).
-
-## Docs
-
-How each part of the game works is in `docs/`, a page each, which the
-[API docs](https://nenuadrian.github.io/nanoMMO/) have in their menu too.
-
-- [Getting started](docs/getting-started.md) goes from a clone to playing, on macOS and Ubuntu, and
-  says what each error means.
-- [Gameplay](docs/gameplay.md) covers making a character, monsters, health and levels, fighting,
-  skills, items and gold, quests, chat, guilds, trading, crafting, duels and guild wars, factions,
-  the names over heads, and the help and the settings.
-- [Content](docs/content.md) has the items, monsters, NPCs, quests, skills, recipes and factions, as
-  data the servers, the client and the bots read, checked as a graph in smollerGraph.
-- [NPCs](docs/npcs.md) says who stands where, and has the heralds and the storyteller, which tells
-  stories with mvGPT.
-- [Graphics and sound](docs/graphics.md) covers the characters, the interface, the map, the sky, day
-  and night, the weather, the music, the sound effects and the weather's, made from numbers, and the
-  post-processing, with bloom, cel shading and anti-aliasing.
-- [Cinema](docs/cinema.md) covers filming the game frame by frame, in slow motion, with a stage of
-  players and monsters, for the trailer.
-- [Worlds and lands](docs/worlds.md) covers the game servers, which Consul lists, and each world's
-  lands and dungeons.
-  - [The island](docs/island.md) covers each land's ground, trees and sea, made from a seed, and
-    drawing them fast.
-- [Networking](docs/networking.md) covers TCP and UDP when packets are lost, what each player gets,
-  and what happens near them.
-- [Accounts, logins and TLS](docs/accounts.md) has the login server, the tokens, and TLS with an
-  authority of our own.
-- [Saving players and migrations](docs/saving.md) covers the players in Redis, the saver that takes
-  them on to MySQL, and Flyway's migrations.
-- [The website](docs/website.md) covers the Laravel website, with its rankings and accounts.
-- [Monitoring, logs, traces and analytics](docs/monitoring.md) covers Prometheus and Grafana, the
-  bots, alerts, logs in Loki, traces in Tempo, and analytics in ClickHouse.
-- [Benchmarking and profiling](docs/benchmarking.md) has the load test, flame graphs, Pyroscope and
-  Tracy, and chaos experiments.
-- [Reliability](docs/reliability.md) has the objectives and their error budgets, the alerts on how
-  fast those burn, what breaking things on purpose found, and the
-  [postmortems](docs/postmortems/README.md).
-- [Deployment](docs/deployment.md) covers running a server with Docker Compose, handing players over
-  without downtime, and deploying on push.
-  - [The client in a browser](docs/web.md) covers the client built with Emscripten, drawing with
-    WebGL 2 in a page, what differs there, and playing offline, and online through the gateway.
-- [Translations](docs/translations.md) has the client in English and Romanian, gettext's PO files,
-  plurals, the content's names, the servers' sentences as messages the client translates,
-  pseudo-localisation, adding a language, and what stays English.
-- [Code style and checks](docs/checks.md) covers clang-format and cpplint, the sanitizers, the
-  fuzzers, clang-tidy and the coverage report.
-- [Versions and dependencies](docs/releases.md) covers the game's version, which clients the login
-  server lets in, releases, and keeping the libraries, images and packages up to date.
-- [Decisions](docs/decisions/README.md) says why the game is built the way it is, with a short record
-  for each choice that would be costly to undo, and what it costs us.
