@@ -31,12 +31,15 @@ asio::ip::udp::socket TakenForUdp(asio::io_context& io) {
   }
 }
 
+// Port 0 a few times, as Server::Start asks: the number the system gives TCP
+// can be one taken for UDP, now and then on Windows as in Docker.
 TEST(ListenAndBind, ListensAndBindsOnePortTheSystemPicks) {
   asio::io_context io;
   asio::ip::tcp::acceptor acceptor(io);
   asio::ip::udp::socket socket(io);
-  const std::array<uint16_t, 1> ports = {0};
-  ASSERT_TRUE(nanommo::ListenAndBind(acceptor, socket, ports).ok());
+  const std::array<uint16_t, 8> ports = {};
+  const absl::Status status = nanommo::ListenAndBind(acceptor, socket, ports);
+  ASSERT_TRUE(status.ok()) << status;
   EXPECT_NE(acceptor.local_endpoint().port(), 0);
   EXPECT_EQ(socket.local_endpoint().port(), acceptor.local_endpoint().port());
 }
@@ -66,8 +69,9 @@ TEST(ListenAndBind, MovesOnFromAPortTakenForUdp) {
   const uint16_t port = taken.local_endpoint().port();
   asio::ip::tcp::acceptor acceptor(io);
   asio::ip::udp::socket socket(io);
-  const std::array<uint16_t, 2> ports = {port, 0};
-  ASSERT_TRUE(nanommo::ListenAndBind(acceptor, socket, ports).ok());
+  const std::array<uint16_t, 8> ports = {port, 0, 0, 0, 0, 0, 0, 0};
+  const absl::Status status = nanommo::ListenAndBind(acceptor, socket, ports);
+  ASSERT_TRUE(status.ok()) << status;
   EXPECT_NE(acceptor.local_endpoint().port(), port);
   EXPECT_EQ(socket.local_endpoint().port(), acceptor.local_endpoint().port());
 }

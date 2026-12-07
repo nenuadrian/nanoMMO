@@ -1,5 +1,3 @@
-[![nanoMMO, an MMORPG built from scratch in C++](.github/game.gif)](https://nanommo.nenuadrian.com)
-
 # nanoMMO
 
 [![CI](https://github.com/nenuadrian/nanommo/actions/workflows/ci.yml/badge.svg)](https://github.com/nenuadrian/nanommo/actions/workflows/ci.yml) [![Dependencies](https://github.com/nenuadrian/nanommo/actions/workflows/dependencies.yml/badge.svg)](https://github.com/nenuadrian/nanommo/actions/workflows/dependencies.yml)
@@ -21,9 +19,7 @@ episode one. Each episode's code is a git tag (`ep001/end`, `ep002/end`, ...), a
 [the series' website](https://nanommo.nenuadrian.com) has a page for each episode, with its code at
 each step. The reasons behind the design are in [docs/decisions](docs/decisions/).
 
-![Playing nanoMMO, with arthur's portrait and his target at the top, the compass and the round minimap, the chat and the hotbar](docs/screens/playing.jpg)
-
-![A crowd of bots in the Meadows, around the spires](docs/screens/interface.jpg)
+![Playing nanoMMO, from the login screen and a character to the meadow by the heralds and into Campus Martius](docs/screens/game.gif)
 
 More screens, and every episode, are on [the series' website](https://nanommo.nenuadrian.com).
 

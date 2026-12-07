@@ -7,6 +7,15 @@ A version is MAJOR.MINOR.PATCH, from `project()` in `CMakeLists.txt`. While the 
 changing what the client and the servers say to each other. The login server lets in a client of
 its own major and minor version, and turns any other away.
 
+## 0.97.11 (2026-12-07)
+
+- The tests of a world server's ports ask the system for a port a few times, as a server on port 0
+  does, and say why when they can't bind one. On Windows, as in Docker, the number the system gives
+  TCP is now and then one taken for UDP already, and Windows' CI failed on it with a single try.
+- The README shows its GIF of the game under the introduction, from `docs/screens/`, in place of
+  its two screens. 0.97.10 moved the GIF there and took the screens out, while the README, the API
+  docs and the version still had the old places, which left the README's three pictures broken.
+
 ## 0.97.9 (2026-12-01)
 
 - The README opens with a GIF of the game as it is now, from the login screen to Campus Martius,
