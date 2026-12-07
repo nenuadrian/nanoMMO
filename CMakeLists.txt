@@ -75,8 +75,8 @@ FetchContent_Declare(
 )
 FetchContent_Declare(
   imgui
-  URL https://github.com/ocornut/imgui/archive/refs/tags/v1.93.0.tar.gz
-  URL_HASH SHA256=f7bf6bc76e5d79d40d751096663e6c5d18daf08129dd52e7f7b09e4251c8eeee
+  URL https://github.com/ocornut/imgui/archive/refs/tags/v1.93.1.tar.gz
+  URL_HASH SHA256=ab054563b427b32d3096a1bd975813d355aaabecfeb537f13cfda9d1dedfe2af
 )
 FetchContent_Declare(
   rlimgui
@@ -207,8 +207,8 @@ if(NANOMMO_SANITIZE MATCHES "thread")
 endif()
 FetchContent_Declare(
   httplib
-  URL https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.67.0.tar.gz
-  URL_HASH SHA256=be711ddaf7a3655d8f23aa5655709250b24d247aedd4b2629989d18b6164e5be
+  URL https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.70.0.tar.gz
+  URL_HASH SHA256=8692d235059c79e96967688f172e9db0ae3a3aebceeeadbe8606f28418775a48
   SYSTEM
 )
 FetchContent_MakeAvailable(httplib)
@@ -220,8 +220,8 @@ FetchContent_MakeAvailable(httplib)
 # they use, stay out when another project fetches it.
 FetchContent_Declare(
   smollergraph
-  URL https://github.com/nenuadrian/smollerGraph/archive/refs/tags/v0.20.2.tar.gz
-  URL_HASH SHA256=224f3c41da983a5849c177188e5bed450704f6d34a4143b4e3acd50b000ebeb5
+  URL https://github.com/nenuadrian/smollerGraph/archive/refs/tags/v0.21.0.tar.gz
+  URL_HASH SHA256=fa5fbb8d72b38ca40a487baacb06ce182e3a4374c43147ad01cef0152ac2d975
   SYSTEM
   EXCLUDE_FROM_ALL
 )
