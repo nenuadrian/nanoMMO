@@ -1,1 +1,1 @@
-transformers==5.23.0
+transformers==5.26.0
