@@ -91,8 +91,8 @@ set(protobuf_WITH_ZLIB OFF)
 set(protobuf_MSVC_STATIC_RUNTIME OFF)
 FetchContent_Declare(
   protobuf
-  URL https://github.com/protocolbuffers/protobuf/archive/refs/tags/v36.2.tar.gz
-  URL_HASH SHA256=7e7eaf580ec77f1a392ff1ab1013c13d3b04a6716f002f697f67f3c1113f0530
+  URL https://github.com/protocolbuffers/protobuf/archive/refs/tags/v37.0.tar.gz
+  URL_HASH SHA256=4183b5142e70e8be782db7dcb63b97b6ae2e7583800d850c50d11d40ddf0f58f
   SYSTEM
 )
 FetchContent_MakeAvailable(protobuf)
@@ -135,8 +135,8 @@ FetchContent_Declare(
 )
 FetchContent_Declare(
   imgui
-  URL https://github.com/ocornut/imgui/archive/refs/tags/v1.93.0.tar.gz
-  URL_HASH SHA256=f7bf6bc76e5d79d40d751096663e6c5d18daf08129dd52e7f7b09e4251c8eeee
+  URL https://github.com/ocornut/imgui/archive/refs/tags/v1.93.1.tar.gz
+  URL_HASH SHA256=ab054563b427b32d3096a1bd975813d355aaabecfeb537f13cfda9d1dedfe2af
 )
 FetchContent_Declare(
   rlimgui
@@ -257,8 +257,8 @@ FetchContent_MakeAvailable(hne)
 # triangles as a low-poly figure has (client/figures/hair.cc).
 FetchContent_Declare(
   meshoptimizer
-  URL https://github.com/zeux/meshoptimizer/archive/refs/tags/v0.22.tar.gz
-  URL_HASH SHA256=e296cf0685b6421f84bd8a44d0a3cca82a219500f11c793dfbb6087ec86bb1a3
+  URL https://github.com/zeux/meshoptimizer/archive/refs/tags/v1.3.tar.gz
+  URL_HASH SHA256=ca4f47d451201593904b9e3067fa54b65db94bc34ab5173864950862b748a145
   SYSTEM
 )
 FetchContent_MakeAvailable(meshoptimizer)
@@ -306,8 +306,8 @@ if(NANOMMO_SANITIZE MATCHES "thread")
 endif()
 FetchContent_Declare(
   httplib
-  URL https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.67.0.tar.gz
-  URL_HASH SHA256=be711ddaf7a3655d8f23aa5655709250b24d247aedd4b2629989d18b6164e5be
+  URL https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.70.0.tar.gz
+  URL_HASH SHA256=8692d235059c79e96967688f172e9db0ae3a3aebceeeadbe8606f28418775a48
   SYSTEM
 )
 FetchContent_MakeAvailable(httplib)
@@ -317,8 +317,8 @@ FetchContent_MakeAvailable(httplib)
 # with ours, TSan settings included, without its tests.
 FetchContent_Declare(
   smollergraph
-  URL https://github.com/nenuadrian/smollerGraph/archive/refs/tags/v0.20.2.tar.gz
-  URL_HASH SHA256=224f3c41da983a5849c177188e5bed450704f6d34a4143b4e3acd50b000ebeb5
+  URL https://github.com/nenuadrian/smollerGraph/archive/refs/tags/v0.21.0.tar.gz
+  URL_HASH SHA256=fa5fbb8d72b38ca40a487baacb06ce182e3a4374c43147ad01cef0152ac2d975
   SYSTEM
   EXCLUDE_FROM_ALL
 )
