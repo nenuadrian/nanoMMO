@@ -33,7 +33,7 @@ services:
         condition: service_healthy
 
   redis:
-    image: redis:8.10.3
+    image: redis:8.12.2
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
       - redis:/data
@@ -44,7 +44,7 @@ services:
     restart: unless-stopped
 
   consul:
-    image: hashicorp/consul:2.1.0
+    image: hashicorp/consul:2.1.1
     command: ["agent", "-dev", "-client=0.0.0.0", "-log-level=warn"]
     healthcheck:
       test: ["CMD", "consul", "members"]
